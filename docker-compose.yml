@@ -1,0 +1,54 @@
+version: '3.8'
+
+services:
+  greenplum:
+    # Используем PostgreSQL 9.4.26 (совместим с Greenplum)
+    image: postgres:9.4
+    container_name: greenplum-singlenode
+    hostname: greenplum-master
+    
+    environment:
+      # Параметры инициализации
+      POSTGRES_DB: postgres
+      POSTGRES_USER: gpadmin
+      POSTGRES_PASSWORD: gpadmin
+    
+    ports:
+      - "5432:5432"
+    
+    volumes:
+      # Хранилище данных
+      - greenplum_data:/var/lib/postgresql/data
+      # Хранилище логов
+      - greenplum_logs:/var/log/postgresql
+      # Конфиги для инициализации
+      - ./init-scripts:/docker-entrypoint-initdb.d:ro
+    
+    # Проверка здоровья контейнера
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gpadmin"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 40s
+    
+    # Политика перезапуска
+    restart: unless-stopped
+    
+    networks:
+      - greenplum_network
+    
+    # Дополнительные параметры
+    sysctls:
+      - kernel.shmmax=1073741824
+      - kernel.shmmni=4096
+
+volumes:
+  greenplum_data:
+    driver: local
+  greenplum_logs:
+    driver: local
+
+networks:
+  greenplum_network:
+    driver: bridge
