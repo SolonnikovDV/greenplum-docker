@@ -1,0 +1,203 @@
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+ f_dq_proc_info_monitoring 
+---------------------------
+ 
+(1 row)
+
+        scenario        |                 ctl_name                 |                    func_name                     |    stat     | err |          load_ts           
+------------------------+------------------------------------------+--------------------------------------------------+-------------+-----+----------------------------
+ DEPAGRMNTAGGR          | SSDWH_stg_dep_agrmnt_aggr                | f_stg_proxy_mart_dep_agrmnt_aggr                 | NOT STARTED |     | 2026-07-09 07:38:38.416273
+ DEPAGRMNTRSTATEUNION   | SSDWH_ft_dep_agrmnt_state_union          | f_stg_proxy_mart_ft_dep_agrmnt_state_union       | NOT STARTED |     | 2026-07-09 07:38:38.416273
+ EPKCAMPAIGNDAILY       | SSDWH_epk_campaign_daily                 | f_stg_proxy_mart_epk_campaign_daily              | NOT STARTED |     | 2026-07-09 07:38:38.416273
+ FTCLIENTAGGRMMTH       | SSDWH_stg_ft_client_aggr_mnth            | f_stg_proxy_mart_ft_client_aggr_mnth             | NOT STARTED |     | 2026-07-09 07:38:38.416273
+ FTDEPAGRMNTTXNDETUNION | SSDWH_stg_ft_dep_agrmnt_txn_det_union    | f_stg_proxy_mart_stg_ft_dep_agrmnt_txn_det_union | NOT STARTED |     | 2026-07-09 07:38:38.416273
+ FTTXNDETUNION          | SSDWH_stg_ft_txn_det_union               | f_stg_proxy_mart_ft_txn_det_union                | NOT STARTED |     | 2026-07-09 07:38:38.416273
+ GEOSTR                 | SSDWH_stg_v_ref_geostr_xmap_freeze_daily | f_stg_proxy_mart_v_ref_geostr_xmap_freeze_daily  | NOT STARTED |     | 2026-07-09 07:38:38.416273
+ MERCHANTSWAYPPRB       | SSDWH_stg_merchants_way_pprb             | f_stg_proxy_mart_merchants_way_pprb              | NOT STARTED |     | 2026-07-09 07:38:38.416273
+ SCDCARDAGRMNTUNION     | SSDWH_stg_scd_card_agrmnt_union          | f_stg_proxy_mart_scd_card_agrmnt_union           | NOT STARTED |     | 2026-07-09 07:38:38.416273
+ SCDDEPAGRMNTUNION      | SSDWH_stg_scd_dep_agrmnt_union           | f_stg_proxy_mart_scd_dep_agrmnt_union            | NOT STARTED |     | 2026-07-09 07:38:38.416273
+ TAGRBALPROD            | SSDWH_t_agr_bal_prod                     | f_stg_proxy_mart_t_agr_bal_prod                  | NOT STARTED |     | 2026-07-09 07:38:38.416273
+ TAGRTRADECOADUHIST     | SSDWH_stg_t_agr_trade_coa_du_hist        | f_stg_proxy_mart_t_agr_trade_coa_du_hist         | NOT STARTED |     | 2026-07-09 07:38:38.416273
+ TAGRTRADECOAPIF        | SSDWH_stg_t_agr_trade_coa_pif            | f_stg_proxy_mart_t_agr_trade_coa_pif             | NOT STARTED |     | 2026-07-09 07:38:38.416273
+ TAGRTRADEOPTN          | SSDWH_stg_t_agr_trade_optn               | f_stg_proxy_mart_t_agr_trade_optn                | NOT STARTED |     | 2026-07-09 07:38:38.416273
+(14 rows)
+
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+LINE 23:  insert into /*s_grnplm_vd_rozn_ss_users_temp.*/s_grnplm_vd_...
+          ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+LINE 23:  insert into /*s_grnplm_vd_rozn_ss_users_temp.*/s_grnplm_vd_...
+          ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+LINE 23:  insert into /*s_grnplm_vd_rozn_ss_users_temp.*/s_grnplm_vd_...
+          ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+LINE 23:  insert into /*s_grnplm_vd_rozn_ss_users_temp.*/s_grnplm_vd_...
+          ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+LINE 23:  insert into /*s_grnplm_vd_rozn_ss_users_temp.*/s_grnplm_vd_...
+          ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+LINE 23:  insert into /*s_grnplm_vd_rozn_ss_users_temp.*/s_grnplm_vd_...
+          ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "
+LINE 23:  insert into /*s_grnplm_vd_rozn_ss_users_temp.*/s_grnplm_vd_...
+          ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg0 172.20.0.2:6000 pid=5341)
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05c_core_functions.sql:19162: NOTICE:  identifier "Дата завершения установки на ПРОМ (план)" will be truncated to "Дата завершения установки на ПРОМ "  (seg1 172.20.0.2:6001 pid=5342)
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION

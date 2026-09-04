@@ -1,0 +1,65 @@
+=== schema count ===
+              nspname              
+-----------------------------------
+ s_grnplm_ld_rozn_electron_aaas_dm
+ s_grnplm_ld_rozn_electron_s
+ s_grnplm_vd_rozn_mpp_aaas_vd
+ s_grnplm_vd_rozn_mpp_daas_bf_vd
+ s_grnplm_vd_rozn_mpp_daas_hdp_vd
+ s_grnplm_vd_rozn_mpp_daas_ub_vd
+ s_grnplm_vd_rozn_ss_core
+ s_grnplm_vd_rozn_ss_core_dm
+ s_grnplm_vd_rozn_ss_exchange
+ s_grnplm_vd_rozn_ss_external_dm
+ s_grnplm_vd_rozn_ss_nps
+ s_grnplm_vd_rozn_ss_reports
+ s_grnplm_vd_rozn_ss_stg
+ s_grnplm_vd_rozn_ss_udlprod
+ s_grnplm_vd_rozn_ss_users_temp
+(15 rows)
+
+=== key types ===
+     typname      
+------------------
+ tp_log_entry
+ tp_log_instance
+ tp_parent_static
+(3 rows)
+
+=== object counts by schema/type ===
+             schema             |   kind   | cnt  
+--------------------------------+----------+------
+ s_grnplm_vd_rozn_ss_core       | c        |    3
+ s_grnplm_vd_rozn_ss_core       | index    |    1
+ s_grnplm_vd_rozn_ss_core       | sequence |    5
+ s_grnplm_vd_rozn_ss_core       | table    | 3165
+ s_grnplm_vd_rozn_ss_core       | view     |    6
+ s_grnplm_vd_rozn_ss_core_dm    | view     |   14
+ s_grnplm_vd_rozn_ss_exchange   | table    |    2
+ s_grnplm_vd_rozn_ss_exchange   | view     |   38
+ s_grnplm_vd_rozn_ss_nps        | table    |    1
+ s_grnplm_vd_rozn_ss_reports    | view     |   25
+ s_grnplm_vd_rozn_ss_stg        | sequence |    4
+ s_grnplm_vd_rozn_ss_stg        | table    |  549
+ s_grnplm_vd_rozn_ss_stg        | view     |  116
+ s_grnplm_vd_rozn_ss_udlprod    | table    |    4
+ s_grnplm_vd_rozn_ss_users_temp | table    |    3
+(15 rows)
+
+=== function counts ===
+          schema          | fn_cnt 
+--------------------------+--------
+ s_grnplm_vd_rozn_ss_core |    149
+ s_grnplm_vd_rozn_ss_stg  |    226
+(2 rows)
+
+=== key objects ===
+              obj              | present 
+-------------------------------+---------
+ sq_procedure_run_id           | t
+ dm_client_marker              | t
+ srv_create_log                | t
+ core_dm.dm_client_marker view | t
+(4 rows)
+
+=== verify: OK ===

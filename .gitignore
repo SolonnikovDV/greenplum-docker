@@ -1,2 +1,4 @@
-aum_scripts
-func_arch
+.cursor/
+.vscode/
+stands/*.yml
+!stands/.gitkeep

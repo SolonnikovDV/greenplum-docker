@@ -1,0 +1,3 @@
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/03_aliases.sql:4: NOTICE:  view "dm_clnt_marker" does not exist, skipping
+DROP VIEW
+CREATE VIEW

@@ -1,0 +1,9 @@
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/01_types.sql:4: NOTICE:  type "s_grnplm_vd_rozn_ss_core.tp_log_instance" does not exist, skipping
+DROP TYPE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/01_types.sql:5: NOTICE:  type "s_grnplm_vd_rozn_ss_core.tp_log_entry" does not exist, skipping
+DROP TYPE
+CREATE TYPE
+CREATE TYPE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/01_types.sql:19: NOTICE:  type "s_grnplm_vd_rozn_ss_core.tp_parent_static" does not exist, skipping
+DROP TYPE
+CREATE TYPE

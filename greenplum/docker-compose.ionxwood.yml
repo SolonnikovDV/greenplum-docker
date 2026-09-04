@@ -1,0 +1,25 @@
+# Fallback compose override for ionxwood/greenplum:6.21.0
+# Usage: docker compose -f docker-compose.yml -f greenplum/docker-compose.ionxwood.yml up -d greenplum
+
+services:
+  greenplum:
+    image: ionxwood/greenplum:6.21.0
+    user: root
+    environment:
+      MALLOC_ARENA_MAX: 1
+      TZ: UTC
+      GP_DB: ${GP_DATABASE:-postgres}
+      GP_USER: ${GP_USER:-gpadmin}
+      GP_PASSWORD: ${GP_PASSWORD:-changeme}
+    volumes:
+      - dev_stand_greenplum_data:/srv
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "psql -h localhost -p 5432 -U ${GP_USER:-gpadmin} -d ${GP_DATABASE:-postgres} -c 'select 1' >/dev/null 2>&1 || exit 1",
+        ]
+      interval: 15s
+      timeout: 10s
+      retries: 20
+      start_period: 120s

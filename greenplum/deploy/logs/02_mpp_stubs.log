@@ -1,0 +1,842 @@
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:4: NOTICE:  schema "s_grnplm_ld_rozn_electron_aaas_dm" already exists, skipping
+CREATE SCHEMA
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:5: NOTICE:  schema "s_grnplm_vd_rozn_mpp_aaas_vd" already exists, skipping
+CREATE SCHEMA
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:6: NOTICE:  schema "s_grnplm_vd_rozn_mpp_daas_bf_vd" already exists, skipping
+CREATE SCHEMA
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:7: NOTICE:  schema "s_grnplm_vd_rozn_mpp_daas_hdp_vd" already exists, skipping
+CREATE SCHEMA
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:8: NOTICE:  schema "s_grnplm_vd_rozn_mpp_daas_ub_vd" already exists, skipping
+CREATE SCHEMA
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:9: NOTICE:  schema "s_grnplm_vd_rozn_ss_core" already exists, skipping
+CREATE SCHEMA
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:10: NOTICE:  schema "s_grnplm_vd_rozn_ss_nps" already exists, skipping
+CREATE SCHEMA
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:11: NOTICE:  schema "s_grnplm_vd_rozn_ss_stg" already exists, skipping
+CREATE SCHEMA
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:12: NOTICE:  schema "s_grnplm_vd_rozn_ss_udlprod" already exists, skipping
+CREATE SCHEMA
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:13: NOTICE:  schema "s_grnplm_vd_rozn_ss_users_temp" already exists, skipping
+CREATE SCHEMA
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:15: NOTICE:  table "lnk_epkid2epkid_fin" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:18: NOTICE:  table "dim_ecosys_client_agg_day" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:21: NOTICE:  view "v_ref_geostr_xmap_freeze_daily_uq" does not exist, skipping
+DROP VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:24: NOTICE:  table "cod_dep_agrmnt" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:27: NOTICE:  table "cod_dep_agrmnt_full" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:30: NOTICE:  table "cod_dep_agrmnt_txn_det" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:33: NOTICE:  table "dep_agrmnt_state" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:36: NOTICE:  table "dep_agrmnt_txn_det" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:39: NOTICE:  table "dm_card_merchants" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:42: NOTICE:  table "ft_card_txn_union" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:45: NOTICE:  table "ft_client_aggr_mnth" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:48: NOTICE:  table "ft_client_mnth_aggr" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:51: NOTICE:  table "ft_epk_campaign_daily" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:54: NOTICE:  table "ft_sberprime_sberprime" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:57: NOTICE:  table "ref_card_mcc" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:60: NOTICE:  table "ref_card_mcc_group" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:63: NOTICE:  table "ref_card_mcc_subgroup" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:66: NOTICE:  table "ref_card_product" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:69: NOTICE:  table "ref_card_txn_type" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:72: NOTICE:  table "scd_card_agrmnt_union" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:75: NOTICE:  table "scd_card_card_union" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:78: NOTICE:  view "v_agr_bal_prod" does not exist, skipping
+DROP VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:81: NOTICE:  view "v_agr_trade_coa_du_hist" does not exist, skipping
+DROP VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:84: NOTICE:  view "v_agr_trade_coa_pif" does not exist, skipping
+DROP VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:87: NOTICE:  view "v_agr_trade_optn" does not exist, skipping
+DROP VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:90: NOTICE:  table "ext_transact_credit_main_loaner" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:93: NOTICE:  table "ext_vsp_saphr_nrt_data" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:96: NOTICE:  table "epk_client" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:99: NOTICE:  table "ext_" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:102: NOTICE:  table "ext_agr_trade_coa_du_hist" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:105: NOTICE:  table "ext_agr_trade_coa_pif" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:108: NOTICE:  table "ext_agr_trade_optn" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:111: NOTICE:  table "ext_blago_agr_bal" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:114: NOTICE:  table "ext_client_operations" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:117: NOTICE:  table "ext_cod" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:120: NOTICE:  table "ext_cod13_dep_agrmnt" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:123: NOTICE:  table "ext_cod13_dep_agrmnt_txn_det" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:126: NOTICE:  table "ext_cod_dep_agrmnt_full" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:129: NOTICE:  table "ext_crncy_rate_pprb" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:132: NOTICE:  table "ext_custcod_dm_tariff_plan_" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:135: NOTICE:  table "ext_custcod_dm_tariff_plan_13" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:138: NOTICE:  table "ext_custepk_epkid_2_finalepkid" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:141: NOTICE:  table "ext_custom_rozn_autopay_payments" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:144: NOTICE:  table "ext_dep_agrmnt_aggr" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:147: NOTICE:  table "ext_dep_agrmnt_txn_det_union" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:150: NOTICE:  table "ext_ft_acct_state_daily" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:153: NOTICE:  table "ext_ft_client_aggr_mnth" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:156: NOTICE:  table "ext_introd_orders_releases1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:159: NOTICE:  table "ext_introd_orders_releases2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:162: NOTICE:  table "ext_is0121_bo_je_details_h" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:165: NOTICE:  table "ext_jira_alpha_app_user1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:168: NOTICE:  table "ext_jira_alpha_conf_el_options1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:171: NOTICE:  table "ext_jira_alpha_conf_el_values1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:174: NOTICE:  table "ext_jira_alpha_customfield_option1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:177: NOTICE:  table "ext_jira_alpha_customfield_value1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:180: NOTICE:  table "ext_jira_alpha_issue1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:183: NOTICE:  table "ext_jira_alpha_issue_status" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:186: NOTICE:  table "ext_jira_alpha_its_options1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:189: NOTICE:  table "ext_jira_alpha_its_values1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:192: NOTICE:  table "ext_jira_alpha_project1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:195: NOTICE:  table "ext_jira_alpha_user1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:198: NOTICE:  table "ext_jira_app_user2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:201: NOTICE:  table "ext_jira_conf_el_options2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:204: NOTICE:  table "ext_jira_conf_el_values2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:207: NOTICE:  table "ext_jira_customfield_option2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:210: NOTICE:  table "ext_jira_customfield_value2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:213: NOTICE:  table "ext_jira_issue_status2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:216: NOTICE:  table "ext_jira_its_options2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:219: NOTICE:  table "ext_jira_its_values2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:222: NOTICE:  table "ext_jira_user2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:225: NOTICE:  table "ext_jiraissue2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:228: NOTICE:  table "ext_jiraproject2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:231: NOTICE:  table "ext_mark_deposit_" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:234: NOTICE:  table "ext_mark_deposit_new" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:237: NOTICE:  table "ext_mark_offcashcomp_new" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:240: NOTICE:  table "ext_obesp1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:243: NOTICE:  table "ext_obesp2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:246: NOTICE:  table "ext_obesp_detail1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:249: NOTICE:  table "ext_obesp_detail2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:252: NOTICE:  table "ext_parent_features_autopay_templates" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:255: NOTICE:  table "ext_personal_data_sm_table1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:258: NOTICE:  table "ext_personal_data_sm_table2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:261: NOTICE:  table "ext_pprb_transfers" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:264: NOTICE:  table "ext_private_option_" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:267: NOTICE:  table "ext_private_service_package_" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:270: NOTICE:  table "ext_pxf_as_jupiter_pay_payment" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:273: NOTICE:  table "ext_pxf_as_jupiter_pay_register" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:276: NOTICE:  table "ext_pxf_as_jupiter_pay_register_row" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:279: NOTICE:  table "ext_pxf_as_jupiter_pay_registerlink" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:282: NOTICE:  table "ext_pxf_as_jupiter_pay_task" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:285: NOTICE:  table "ext_pxf_cod" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:288: NOTICE:  table "ext_pxf_cod_deposit_new" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:291: NOTICE:  table "ext_pxf_cod_depotrusted_new" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:294: NOTICE:  identifier "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator" will be truncated to "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatacha"
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:294: NOTICE:  table "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatacha" does not exist, skipping
+DROP TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:295: NOTICE:  identifier "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator" will be truncated to "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatacha"
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:297: NOTICE:  identifier "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclientmarker" will be truncated to "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclien"
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:297: NOTICE:  table "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclien" does not exist, skipping
+DROP TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:298: NOTICE:  identifier "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclientmarker" will be truncated to "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclien"
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:300: NOTICE:  table "ext_pxf_com_sbt_bm_ucp_retail_model_individual_deathdate" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:303: NOTICE:  table "ext_pxf_com_sbt_bm_ucp_retail_model_individual_frontmarker" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:306: NOTICE:  table "ext_pxf_com_sbt_bm_ucp_retail_model_individual_individual" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:309: NOTICE:  table "ext_pxf_com_sbt_bm_ucp_retail_model_individual_preferences" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:312: NOTICE:  table "ext_pxf_custom_rb_epk__epk_lnk_host_id" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:315: NOTICE:  table "ext_pxf_custom_rb_epk_client" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:318: NOTICE:  table "ext_pxf_ft_master_hstg" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:321: NOTICE:  table "ext_pxf_ft_sbercard_parent" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:324: NOTICE:  table "ext_pxf_internal_cod_client_epkid_" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:327: NOTICE:  table "ext_pxf_internal_cod_client_epkid_hist_" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:330: NOTICE:  table "ext_pxf_internal_cod_client_person_" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:333: NOTICE:  table "ext_pxf_internal_cod_client_person_hist_" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:336: NOTICE:  table "ext_pxf_jupiter_cl_bankreq" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:339: NOTICE:  table "ext_pxf_jupiter_cl_dogovors" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:342: NOTICE:  table "ext_pxf_jupiter_cl_fl" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:345: NOTICE:  table "ext_pxf_jupiter_cl_ul" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:348: NOTICE:  table "ext_pxf_jupiter_ndg_contracts" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:351: NOTICE:  table "ext_pxf_jupiter_pay_payment" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:354: NOTICE:  table "ext_pxf_jupiter_pay_register" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:357: NOTICE:  table "ext_pxf_jupiter_pay_register_row" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:360: NOTICE:  table "ext_pxf_jupiter_pay_registerlink" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:363: NOTICE:  table "ext_pxf_jupiter_pay_task" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:366: NOTICE:  table "ext_pxf_stg_custom_rb_cod_dep_agrmnt_txn_det_" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:369: NOTICE:  table "ext_pxf_way4_custom_rb_card__card" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:372: NOTICE:  table "ext_pxf_way4_custom_rb_card__card_agrmnt" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:375: NOTICE:  table "ext_repl_intcod_client_" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:378: NOTICE:  table "ext_repl_intcod_client_13" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:381: NOTICE:  table "ext_rprb_opfi_ru_sbrf_opf_mgmt_entity_privateoption" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:384: NOTICE:  table "ext_sbol_oper" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:387: NOTICE:  table "ext_sbol_type_" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:390: NOTICE:  table "ext_sbp_qts_documents" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:393: NOTICE:  table "ext_ssdwh_pxf_ft_sbercard_data" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:396: NOTICE:  table "ext_stg_custom_rb_cod_dep_agrmnt__" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:399: NOTICE:  table "ext_stg_mark_custcod_dep_agrmnt" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:402: NOTICE:  table "ext_synt_" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:405: NOTICE:  table "ext_synt_bo_je_details_h" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:408: NOTICE:  table "ext_synt_dep_agrmnt_aggr" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:411: NOTICE:  table "ext_synt_deposit" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:414: NOTICE:  table "ext_synt_dq_test_dataflow" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:417: NOTICE:  table "ext_synt_ft_client_aggr_mnth" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:420: NOTICE:  table "ext_synt_ft_dep_agrmnt_state_union" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:423: NOTICE:  table "ext_synt_ft_txn_det_union" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:426: NOTICE:  table "ext_synt_merchants_way_pprb" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:429: NOTICE:  table "ext_synt_scd_card_agrmnt_union" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:432: NOTICE:  table "ext_synt_scd_dep_agrmnt_union" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:435: NOTICE:  table "ext_synt_t_agr_bal_prod" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:438: NOTICE:  table "ext_synt_t_agr_trade_coa_du_hist" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:441: NOTICE:  table "ext_synt_t_agr_trade_coa_pif" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:444: NOTICE:  table "ext_synt_t_agr_trade_optn" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:447: NOTICE:  table "ext_synt_t_dim_agreement" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:450: NOTICE:  table "ext_synt_t_dim_dep_agrmnt" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:453: NOTICE:  table "ext_synt_t_fct_dep_optn" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:456: NOTICE:  table "ext_synt_t_fct_je_details_h" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:459: NOTICE:  table "ext_synt_t_netto_incom_outcom" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:462: NOTICE:  table "ext_synt_t_stg_evk_dic" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:465: NOTICE:  table "ext_synt_t_stg_evk_hist" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:468: NOTICE:  table "ext_synt_t_stg_ref_subscr_sberprime_dic" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:471: NOTICE:  table "ext_synt_t_stg_t_4_25" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:474: NOTICE:  table "ext_synt_v_ref_geostr_xmap_freeze_daily" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:477: NOTICE:  table "ext_synt_v_uvsk_clnt_sb1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:480: NOTICE:  table "ext_synt_v_uvsk_pb_client" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:483: NOTICE:  table "ext_synt_v_uvsk_prmp_client" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:486: NOTICE:  table "ext_synt_vw_8_1" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:489: NOTICE:  table "ext_synt_vw_fos" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:492: NOTICE:  table "ext_synt_vw_infotype_0009" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:495: NOTICE:  table "ext_synt_vw_oss" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:498: NOTICE:  table "ext_synt_vw_oss_dzo" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:501: NOTICE:  table "ext_synt_vw_profile" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:504: NOTICE:  table "ext_synt_vw_profile_dzo" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:507: NOTICE:  table "ext_synt_vw_ref_fos_jira" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:510: NOTICE:  table "ext_uudk_documentinstance" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:513: NOTICE:  table "ext_uudk_documentproduct" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:516: NOTICE:  table "ext_uudk_incomerequest" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:519: NOTICE:  table "ext_uudk_relatedperson" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:522: NOTICE:  table "svd_cxanalitics_kpe" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:525: NOTICE:  table "svd_pens_kod_dict" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:528: NOTICE:  table "svd_sberos_mrg" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:531: NOTICE:  table "t_rep_ekp_rkicp_tb" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:534: NOTICE:  table "bas_sik_chislennost_pao_view" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:537: NOTICE:  table "fos_sberjile" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:540: NOTICE:  table "fos_sberjile_max_dt2" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:748: NOTICE:  identifier "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator" will be truncated to "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatacha"
+DROP TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:749: NOTICE:  identifier "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator" will be truncated to "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatacha"
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:751: NOTICE:  identifier "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclientmarker" will be truncated to "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclien"
+DROP TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/02_mpp_stubs.sql:752: NOTICE:  identifier "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclientmarker" will be truncated to "ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclien"
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE
+DROP TABLE
+CREATE TABLE

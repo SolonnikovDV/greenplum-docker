@@ -1,0 +1,248 @@
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:750: ERROR:  function last_day(timestamp without time zone) does not exist
+LINE 48:    FROM ( SELECT last_day(ft_special_needs_epk.startdate)::d...
+                          ^
+HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:998: ERROR:  function s_grnplm_vd_rozn_ss_core.srv_last_day(date) does not exist
+LINE 4:     s_grnplm_vd_rozn_ss_core.srv_last_day((t1.last_date + '1...
+            ^
+HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:1050: ERROR:  function s_grnplm_vd_rozn_ss_core.srv_last_day(date) does not exist
+LINE 4:     s_grnplm_vd_rozn_ss_core.srv_last_day((t1.last_date + '1...
+            ^
+HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:1635: ERROR:  syntax error at or near "CREATE"
+LINE 55: CREATE OR REPLACE VIEW s_grnplm_vd_rozn_ss_exchange.tech_ft_...
+         ^
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:2427: ERROR:  function last_day(date) does not exist
+LINE 17:             last_day('now'::text::date) AS period_end,
+                     ^
+HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:2688: ERROR:  relation "s_grnplm_vd_rozn_ss_core.t_employee_task_hours" does not exist
+LINE 23: from s_grnplm_vd_rozn_ss_core.t_employee_task_hours;
+              ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:2712: ERROR:  relation "s_grnplm_vd_rozn_ss_core.t_employee_task_hours" does not exist
+LINE 20: from s_grnplm_vd_rozn_ss_core.t_employee_task_hours;
+              ^
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:2827: ERROR:  relation "s_grnplm_vd_rozn_ss_stg.t_ft_dep_agrmnt_state_union" does not exist
+LINE 7:    FROM s_grnplm_vd_rozn_ss_stg.t_ft_dep_agrmnt_state_union;
+                ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:2853: ERROR:  relation "s_grnplm_vd_rozn_ss_stg.t_ft_dep_agrmnt_state_union" does not exist
+LINE 4:            FROM s_grnplm_vd_rozn_ss_stg.t_ft_dep_agrmnt_stat...
+                        ^
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:3366: ERROR:  column "is_increment" does not exist
+LINE 11:   is_increment
+           ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:3422: ERROR:  relation "s_grnplm_vd_rozn_ss_core.t_rep_ekp_rkicp_tb" does not exist
+LINE 52: FROM s_grnplm_vd_rozn_ss_core.t_rep_ekp_rkicp_tb;
+              ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:3478: ERROR:  relation "s_grnplm_vd_rozn_ss_core.t_rep_ekp_rkicp_tb" does not exist
+LINE 52: FROM s_grnplm_vd_rozn_ss_core.t_rep_ekp_rkicp_tb;
+              ^
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:4392: ERROR:  function s_grnplm_vd_rozn_ss_core.fn_months_between(date, date) does not exist
+LINE 9:     s_grnplm_vd_rozn_ss_core.fn_months_between(t_stg_epk_cli...
+            ^
+HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:5691: ERROR:  function s_grnplm_vd_rozn_ss_core.srv_last_day(date) does not exist
+LINE 33:     s_grnplm_vd_rozn_ss_core.srv_last_day(operbal.report_dt)...
+             ^
+HINT:  No function matches the given name and argument types. You might need to add explicit type casts.
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L04_views.sql:7085: ERROR:  relation "s_grnplm_vd_rozn_ss_exchange.vw_profile" does not exist
+LINE 18:                    FROM s_grnplm_vd_rozn_ss_exchange.vw_prof...
+                                 ^
+CREATE VIEW
+CREATE VIEW

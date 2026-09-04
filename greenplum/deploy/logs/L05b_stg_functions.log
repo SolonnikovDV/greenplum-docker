@@ -1,0 +1,1244 @@
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64015: ERROR:  syntax error at or near "declare"
+LINE 3681: declare
+           ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64016: ERROR:  syntax error at or near "l_stats"
+LINE 1: l_stats bigint;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64017: ERROR:  syntax error at or near "l_stats_common"
+LINE 1: l_stats_common bigint;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64018: ERROR:  syntax error at or near "l_item"
+LINE 1: l_item record;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64019: ERROR:  syntax error at or near "l_msg"
+LINE 1: l_msg text:='';
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64022: ERROR:  syntax error at or near "l_log"
+LINE 2: l_log:=s_grnplm_vd_rozn_ss_core.srv_create_log('sp_prep_stg_...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64023: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, 'p_...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64027: NOTICE:  table "tmp_stg_pxf_internal_cod_client_epkid_hist" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64081: ERROR:  syntax error at or near "for"
+LINE 1: for l_item in (
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64086: ERROR:  syntax error at or near "execute"
+LINE 2:         execute
+                ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64105: ERROR:  syntax error at or near "'create external table s_grnplm_vd_rozn_ss_stg.ext_pxf_internal_cod_client_epkid_hist_'"
+LINE 2:         'create external table s_grnplm_vd_rozn_ss_stg.ext_p...
+                ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64107: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log,'Suc...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64113: ERROR:  syntax error at or near "' insert into tmp_stg_pxf_internal_cod_client_epkid_hist ( '"
+LINE 2:         ' insert into tmp_stg_pxf_internal_cod_client_epkid_...
+                ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64115: ERROR:  syntax error at or near "get"
+LINE 1: get diagnostics l_stats:=row_count;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64117: ERROR:  syntax error at or near "l_msg"
+LINE 1: l_msg:=l_msg || l_item.tb_cd::text || ' ' || l_stats::text |...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64121: ERROR:  syntax error at or near "exception"
+LINE 1: exception when others
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64122: ERROR:  syntax error at or near "raise"
+LINE 1: raise notice 'Error in recreated external table client_epkid...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64123: WARNING:  there is no transaction in progress
+COMMIT
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64125: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, '...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64128: ERROR:  syntax error at or near "'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_internal_cod_client_epkid_hist_'"
+LINE 2:  'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_...
+         ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64129: ERROR:  syntax error at or near "loop"
+LINE 1: end loop;
+            ^
+TRUNCATE TABLE
+INSERT 0 0
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64145: ERROR:  syntax error at or near "get"
+LINE 1: get diagnostics l_stats:=row_count;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64147: ERROR:  syntax error at or near "l_msg"
+LINE 1: l_msg:=l_msg || 'all ' || l_stats::text || '; ';
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64150: ERROR:  syntax error at or near "perform"
+LINE 1: perform s_grnplm_vd_rozn_ss_core.srv_set_parameter_value('PR...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64152: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, '...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64153: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64154: ERROR:  syntax error at or near "return"
+LINE 1: return true;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64157: ERROR:  syntax error at or near "exception"
+LINE 1: exception when others then
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64158: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64159: ERROR:  syntax error at or near "return"
+LINE 1: return false;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64180: ERROR:  syntax error at or near "$$
+EXECUTE ON ANY;
+
+
+-- source: greenplum/scripts/stg/functions/_old_sp_prep_stg_internal_cod_client_person.sql
+-- object: s_grnplm_vd_rozn_ss_stg.sp_prep_stg_internal_cod_client_person (function)
+CREATE OR REPLACE FUNCTION s_grnplm_vd_rozn_ss_stg.sp_prep_stg_internal_cod_client_person(p_pxf_srv text, p_subscription_name_txt text)
+	RETURNS bool
+	LANGUAGE plpgsql
+	SECURITY DEFINER
+	VOLATILE
+	SET search_path = 's_grnplm_vd_rozn_ss_core, s_grnplm_vd_rozn_ss_stg'
+AS $$"
+LINE 2: $$
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64181: ERROR:  syntax error at or near "l_stats"
+LINE 1: l_stats bigint;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64182: ERROR:  syntax error at or near "l_stats_common"
+LINE 1: l_stats_common bigint;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64183: ERROR:  syntax error at or near "l_item"
+LINE 1: l_item record;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64184: ERROR:  syntax error at or near "l_msg"
+LINE 1: l_msg text:='';
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64187: ERROR:  syntax error at or near "l_log"
+LINE 2:  l_log:=s_grnplm_vd_rozn_ss_core.srv_create_log('sp_prep_stg...
+         ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64191: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64195: NOTICE:  table "tmp_stg_pxf_internal_cod_client_person" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64221: ERROR:  syntax error at or near "for"
+LINE 1: for l_item in (
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64224: ERROR:  syntax error at or near "'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_internal_cod_client_person_'"
+LINE 2:   'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext...
+          ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64231: ERROR:  syntax error at or near "'create external table s_grnplm_vd_rozn_ss_stg.ext_pxf_internal_cod_client_person_'"
+LINE 2:   'create external table s_grnplm_vd_rozn_ss_stg.ext_pxf_int...
+          ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64233: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log,'Suc...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64240: ERROR:  syntax error at or near "' insert into tmp_stg_pxf_internal_cod_client_person ( '"
+LINE 2:   ' insert into tmp_stg_pxf_internal_cod_client_person ( ' |...
+          ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64241: ERROR:  syntax error at or near "get"
+LINE 1: get diagnostics l_stats:=row_count;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64243: ERROR:  syntax error at or near "l_msg"
+LINE 1: l_msg:=l_msg || l_item.tb_cd::text || ' ' || l_stats::text |...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64245: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, '...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64248: ERROR:  syntax error at or near "'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_internal_cod_client_person_'"
+LINE 2:   'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext...
+          ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64249: ERROR:  syntax error at or near "loop"
+LINE 1: end loop;
+            ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64252: ERROR:  syntax error at or near "l_stats"
+LINE 1: l_stats := (select count(*) from tmp_stg_pxf_internal_cod_cl...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64256: ERROR:  syntax error at or near "if"
+LINE 1: if l_stats > 0 then
+        ^
+INSERT 0 0
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64266: ERROR:  syntax error at or near "get"
+LINE 1: get diagnostics l_stats:=row_count;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64268: ERROR:  syntax error at or near "l_msg"
+LINE 1: l_msg:=l_msg || 'all ' || l_stats::text || '; ';
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64269: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, '...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64273: ERROR:  syntax error at or near "perform"
+LINE 1: perform s_grnplm_vd_rozn_ss_core.srv_set_parameter_value('PR...
+        ^
+DROP TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64279: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64280: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64281: ERROR:  syntax error at or near "return"
+LINE 1: return true;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64283: ERROR:  syntax error at or near "else"
+LINE 1: else
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64284: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64285: ERROR:  syntax error at or near "return"
+LINE 1: return false;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64286: ERROR:  syntax error at or near "if"
+LINE 1: end if;
+            ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64289: ERROR:  syntax error at or near "exception"
+LINE 1: exception when others then
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64290: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64291: ERROR:  syntax error at or near "return"
+LINE 1: return false;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64312: ERROR:  syntax error at or near "$$
+EXECUTE ON ANY;
+
+
+-- source: greenplum/scripts/stg/functions/_old_sp_prep_stg_internal_cod_client_person_hist.sql
+-- object: s_grnplm_vd_rozn_ss_stg.sp_prep_stg_internal_cod_client_person_hist (function)
+CREATE OR REPLACE FUNCTION s_grnplm_vd_rozn_ss_stg.sp_prep_stg_internal_cod_client_person_hist(p_subscription_name_txt text)
+	RETURNS bool
+	LANGUAGE plpgsql
+	SECURITY DEFINER
+	VOLATILE
+	SET search_path = '"""s_grnplm_vd_rozn_ss_core", "s_grnplm_vd_rozn_ss"""'
+AS $$"
+LINE 2: $$
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64313: ERROR:  syntax error at or near "l_stats"
+LINE 1: l_stats bigint;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64314: ERROR:  syntax error at or near "l_stats_common"
+LINE 1: l_stats_common bigint;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64315: ERROR:  syntax error at or near "l_item"
+LINE 1: l_item record;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64316: ERROR:  syntax error at or near "l_msg"
+LINE 1: l_msg text:='';
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64319: ERROR:  syntax error at or near "l_log"
+LINE 2: l_log:=s_grnplm_vd_rozn_ss_core.srv_create_log('sp_prep_stg_...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64320: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, 'p_...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64325: NOTICE:  table "tmp_stg_pxf_internal_cod_client_person_hist" does not exist, skipping
+DROP TABLE
+CREATE TABLE
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64377: ERROR:  syntax error at or near "for"
+LINE 1: for l_item in (
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64381: ERROR:  syntax error at or near "execute"
+LINE 2:         execute
+                ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64388: ERROR:  syntax error at or near "'create external table s_grnplm_vd_rozn_ss_stg.ext_pxf_internal_cod_client_person_hist_'"
+LINE 2:         'create external table s_grnplm_vd_rozn_ss_stg.ext_p...
+                ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64390: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log,'Suc...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64397: ERROR:  syntax error at or near "' insert into tmp_stg_pxf_internal_cod_client_person_hist ( '"
+LINE 2:         ' insert into tmp_stg_pxf_internal_cod_client_person...
+                ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64398: ERROR:  syntax error at or near "get"
+LINE 1: get diagnostics l_stats:=row_count;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64400: ERROR:  syntax error at or near "l_msg"
+LINE 1: l_msg:=l_msg || l_item.tb_cd::text || ' ' || l_stats::text |...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64402: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, '...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64405: ERROR:  syntax error at or near "'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_internal_cod_client_person_hist_'"
+LINE 2:         'drop external table if exists s_grnplm_vd_rozn_ss_s...
+                ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64409: ERROR:  syntax error at or near "exception"
+LINE 1: exception when others
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64410: ERROR:  syntax error at or near "raise"
+LINE 1: raise notice 'Error in recreated external table client_epkid...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64411: WARNING:  there is no transaction in progress
+COMMIT
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64412: ERROR:  syntax error at or near "loop"
+LINE 1: end loop;
+            ^
+TRUNCATE TABLE
+INSERT 0 0
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64425: ERROR:  syntax error at or near "get"
+LINE 1: get diagnostics l_stats:=row_count;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64427: ERROR:  syntax error at or near "l_msg"
+LINE 1: l_msg:=l_msg || 'all ' || l_stats::text || '; ';
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64428: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, '...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64431: ERROR:  syntax error at or near "perform"
+LINE 1: perform s_grnplm_vd_rozn_ss_core.srv_set_parameter_value('PR...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64433: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, '...
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64434: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64435: ERROR:  syntax error at or near "return"
+LINE 1: return true;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64438: ERROR:  syntax error at or near "exception"
+LINE 1: exception when others then
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64439: ERROR:  syntax error at or near "l_log"
+LINE 1: l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:64440: ERROR:  syntax error at or near "return"
+LINE 1: return false;
+        ^
+psql:/Users/dmitrysolonnikov/PycharmProjects/gp_dq/dev_stand/greenplum/deploy/layers/L05b_stg_functions.sql:65153: ERROR:  unterminated dollar-quoted string at or near "$$
+EXECUTE ON ANY;
+
+
+-- source: greenplum/scripts/stg/functions/_old_sp_prep_stg_ref_ucpclientdatachangeinitiator.sql
+-- object: s_grnplm_vd_rozn_ss_stg.sp_prep_stg_ref_ucpclientdatachangeinitiator (function)
+CREATE OR REPLACE FUNCTION s_grnplm_vd_rozn_ss_stg.sp_prep_stg_ref_ucpclientdatachangeinitiator(p_location_txt text)
+ RETURNS boolean
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 's_grnplm_vd_rozn_ss_core', 's_grnplm_vd_rozn_ss_stg'
+AS $function$
+declare
+	l_log s_grnplm_vd_rozn_ss_core.tp_log_instance;
+	l_stats bigint;
+	l_msg text:='';
+    l_ok_rowcount_threshold bigint; -- минимальное приемлемое количество строк в выгрузке
+    l_ok_flag boolean;
+begin
+
+    l_log:=s_grnplm_vd_rozn_ss_core.srv_create_log('sp_prep_stg_ref_ucpclientdatachangeinitiator');
+    l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+        , '{p_location_txt='||p_location_txt||'}'
+        , 'START');
+
+
+    l_ok_flag := true;               -- флаг отсутствия проблем
+	l_ok_rowcount_threshold = 10;    -- минимальное количество строк в выгрузке по ЦОДу
+
+
+---------------------------------------------------------------------------------------------------------
+-- Сбор данных во внешнюю таблицу --
+
+    drop table if exists tmp_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator;
+    create temporary table tmp_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator (
+    code bigint
+        , description text
+        , id bigint
+        , name text
+        , objectid text
+        , partytype bigint
+        , recordid text
+        , secretname text
+        , startdate text
+        , version bigint
+        , key text
+        , ctl_action text,
+        ctl_validfrom text
+        , ctl_loading text
+    )distributed by (id);
+
+	execute
+	'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator' ;
+	execute
+	'create external table s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator (' ||
+    '  code bigint, description text, id bigint, name text, objectid text, partytype bigint, recordid text, secretname text, startdate text, version bigint, key text, ctl_action text, ' ||
+	'ctl_validfrom text, ctl_loading text'
+	'	) location (''pxf://' || p_location_txt || ''') on all'||
+	'	format ''CUSTOM'' (formatter=''pxfwritable_import'')'||
+	'	encoding ''UTF8''';
+
+	l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log,'Successfully recreated external table ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator  ' , 'INFO');
+
+-- Конец --
+
+-- insert данных ЦОД из временной таблицы в stg-таблицу --
+
+
+    insert into tmp_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator(code, description , id , name , objectid , partytype , recordid , secretname , startdate , version , key , ctl_action , ctl_validfrom , ctl_loading  )
+    select code, description, id, name, objectid, partytype, recordid, secretname, startdate, version, key, ctl_action, ctl_validfrom, ctl_loading
+    from s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator;
+    get diagnostics l_stats:=row_count;
+    l_msg:=l_msg || 'all ' || l_stats::text || '; ';
+    l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+        , 'Insert in tmp_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator from ext table: ' ||l_stats::text
+        , 'INFO');
+
+    if l_stats >= l_ok_rowcount_threshold then
+        truncate table s_grnplm_vd_rozn_ss_stg.stg_ref_ucpclientdatachangeinitiator;
+        insert into s_grnplm_vd_rozn_ss_stg.stg_ref_ucpclientdatachangeinitiator(code, description , id , name , objectid , partytype , recordid , secretname , startdate , version , key , ctl_action , ctl_validfrom , ctl_loading  )
+        select code, description, id, name, objectid, partytype, recordid, secretname, startdate, version, key, ctl_action, ctl_validfrom, ctl_loading
+        from tmp_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator;
+        get diagnostics l_stats:=row_count;
+        l_msg:=l_msg || 'all ' || l_stats::text || '; ';
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+            , 'Insert in stg_ref_ucpclientdatachangeinitiator from tmp table: ' ||l_stats::text
+            , 'INFO');
+
+    else
+        l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+	            , '{p_location_txt=' || p_location_txt || '} '||
+	            'Not enough rows in source.'
+	        ,'FAIL');
+        l_log:=s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator;
+        return false;
+    end if;
+
+-- Конец --
+
+    drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpclientdatachangeinitiator;
+
+	l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+	    , '{p_location_txt='||p_location_txt||'}'
+	    , 'SUCCESS');
+
+    perform s_grnplm_vd_rozn_ss_core.srv_set_parameter_value('PREP_STG_REF_UCPCLIENTDATACHANGEINITIATOR', 'LOAD_DT', cast(current_date as varchar(20)));
+            l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+            , 'PREP_STG_REF_UCPCLIENTDATACHANGEINITIATOR; l_state: ' || current_date::varchar(10)
+            , 'INFO');
+
+	l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+	return true;
+
+exception when others then
+	l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_error(l_log, SQLSTATE, SQLERRM);
+	l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+	return false;
+
+end
+
+$function$;
+
+
+
+-- source: greenplum/scripts/stg/functions/_old_sp_prep_stg_ref_ucpfrontendclientmarker.sql
+-- object: s_grnplm_vd_rozn_ss_stg.sp_prep_stg_ref_ucpfrontendclientmarker (function)
+CREATE OR REPLACE FUNCTION s_grnplm_vd_rozn_ss_stg.sp_prep_stg_ref_ucpfrontendclientmarker(p_location_txt text)
+ RETURNS boolean
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 's_grnplm_vd_rozn_ss_core', 's_grnplm_vd_rozn_ss_stg'
+AS $function$
+declare
+	l_log s_grnplm_vd_rozn_ss_core.tp_log_instance;
+	l_stats bigint;
+	l_msg text:='';
+    l_ok_rowcount_threshold bigint; -- минимальное приемлемое количество строк в выгрузке
+begin
+
+l_log:=s_grnplm_vd_rozn_ss_core.srv_create_log('sp_prep_stg_ref_ucpfrontendclientmarker');
+l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, '{p_location_txt='||p_location_txt||'}', 'START');
+
+-- Очистка stg-таблицы --
+    l_ok_rowcount_threshold = 10;    -- минимальное количество строк в источнике, чтобы считаться корректным
+
+    create temporary table tmp_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclientmarker (
+     code bigint
+        , description text
+        , id bigint
+        , markergroup text
+        , markergroup_short_foreign_key text
+        , name text
+        , objectid text
+        , recordid text
+        , startdate text
+        , version bigint
+        , key text
+        , ctl_action text
+        , ctl_validfrom text
+        , ctl_loading text
+	)distributed by (id);
+
+	execute
+	'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclientmarker' ;
+
+	execute
+	'create external table s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclientmarker (' ||
+    ' code bigint, description text, id bigint, markergroup text, markergroup_short_foreign_key text, name text, objectid text, recordid text, startdate text, version bigint, key text,' ||
+	' ctl_action text, ctl_validfrom text, ctl_loading text'
+	'	) location (''pxf://' || p_location_txt || ''') on all'||
+	'	format ''CUSTOM'' (formatter=''pxfwritable_import'')'||
+	'	encoding ''UTF8''';
+
+	l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log,'Successfully recreated external table ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclientmarker ' , 'INFO');
+
+
+-- Конец --
+
+    -- insert данных ЦОД из временной таблицы в stg-таблицу --
+    insert into tmp_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclientmarker (code, description, id, markergroup, markergroup_short_foreign_key, name, objectid, recordid, startdate ,version , key, ctl_action, ctl_validfrom, ctl_loading)
+    select
+      code , description , id , markergroup , markergroup_short_foreign_key , name , objectid , recordid , startdate , version , key , ctl_action , ctl_validfrom , ctl_loading
+    from s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclientmarker
+    ;
+    get diagnostics l_stats:=row_count;
+    l_msg:=l_msg || 'all ' || l_stats::text || '; ';
+    l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, 'Insert in stg_ref_ucpfrontendclientmarker from ext table: ' ||l_stats::text, 'INFO');
+
+    if l_stats >= l_ok_rowcount_threshold then
+        -- insert данных из временной таблицы в stg-таблицу --
+        truncate table s_grnplm_vd_rozn_ss_stg.stg_ref_ucpfrontendclientmarker;
+        insert into s_grnplm_vd_rozn_ss_stg.stg_ref_ucpfrontendclientmarker(code, description, id, markergroup , markergroup_short_foreign_key , name , objectid , recordid , startdate , version , key , ctl_action , ctl_validfrom , ctl_loading  )
+        select code , description , id , markergroup , markergroup_short_foreign_key , name , objectid , recordid , startdate , version , key , ctl_action , ctl_validfrom , ctl_loading
+        from tmp_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclientmarker;
+        get diagnostics l_stats:=row_count;
+        l_msg:=l_msg || 'all ' || l_stats::text || '; ';
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, 'Insert in stg_ref_ucpfrontendclientmarker from ext table: ' ||l_stats::text, 'INFO');
+    else
+        l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+	            , '{p_location_txt='||p_location_txt||'} '||
+	            'Not enough rows in source.'
+	        ,'FAIL');
+        l_log:=s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclientmarker;
+        return false;
+    end if;
+-- Конец --
+
+    drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_common_model_dictionary_ucpfrontendclientmarker;
+
+	l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+	    , '{p_location_txt='||p_location_txt||'}'
+	    , 'SUCCESS');
+
+    perform s_grnplm_vd_rozn_ss_core.srv_set_parameter_value('PREP_STG_REF_UCPFRONTENDCLIENTMARKER', 'LOAD_DT', cast(current_date as varchar(20)));
+            l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+            , 'PREP_STG_REF_UCPFRONTENDCLIENTMARKER; l_state: ' || current_date::varchar(10)
+            , 'INFO');
+
+	l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+	return true;
+
+exception when others then
+	l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_error(l_log, SQLSTATE, SQLERRM);
+	l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+	return false;
+
+end
+
+$function$;
+
+
+
+-- source: greenplum/scripts/stg/functions/_old_sp_prep_stg_retail_individual_deathdate.sql
+-- object: s_grnplm_vd_rozn_ss_stg.sp_prep_stg_retail_individual_deathdate (function)
+CREATE OR REPLACE FUNCTION s_grnplm_vd_rozn_ss_stg.sp_prep_stg_retail_individual_deathdate(p_location_txt text)
+ RETURNS boolean
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 's_grnplm_vd_rozn_ss_core', 's_grnplm_vd_rozn_ss_stg'
+AS $function$
+declare
+	l_log s_grnplm_vd_rozn_ss_core.tp_log_instance;
+	l_stats bigint;
+	l_msg text:='';
+    l_ok_rowcount_threshold bigint; -- минимальное приемлемое количество строк в выгрузке
+begin
+
+    l_log:=s_grnplm_vd_rozn_ss_core.srv_create_log('sp_prep_stg_retail_individual_deathdate');
+    l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+    		, '{p_location_txt='||p_location_txt||'}'
+   			, 'START');
+
+    l_ok_rowcount_threshold = 10;    -- минимальное количество строк в источнике, чтобы считаться корректным
+
+---------------------------------------------------------------------------------------------------------
+-- Сбор данных во внешнюю таблицу --
+
+    drop table if exists tmp_pxf_com_sbt_bm_ucp_retail_model_individual_deathdate;
+    create temporary table tmp_pxf_com_sbt_bm_ucp_retail_model_individual_deathdate (
+        deathflag boolean
+        , enddate text
+        , id bigint
+        , serviceattributes text
+        , startdate text
+        , updatedatetime text
+        , value text
+        , version int
+        , versionstartdate text
+        , key text
+        , ctl_action text
+        , ctl_validfrom text
+        , ctl_loading text
+	) distributed by(id);
+
+	execute
+	'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_deathdate' ;
+
+	execute
+	'create external table s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_deathdate (' ||
+    'deathflag boolean, enddate text, id bigint, serviceattributes text, startdate text, updatedatetime text, value text, ' ||
+	'version int, versionstartdate text, key text, ctl_action text, ctl_validfrom text, ctl_loading text'
+	'	) location (''pxf://' || p_location_txt || ''') on all'||
+	'	format ''CUSTOM'' (formatter=''pxfwritable_import'')'||
+	'	encoding ''UTF8''';
+	l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log,'Successfully recreated external table ext_pxf_com_sbt_bm_ucp_retail_model_individual_deathdate ', 'INFO');
+
+
+    insert into tmp_pxf_com_sbt_bm_ucp_retail_model_individual_deathdate
+        (enddate , id , serviceattributes , startdate , updatedatetime , value ,  version , versionstartdate, key , ctl_action , ctl_validfrom , ctl_loading  )
+    select enddate , id , serviceattributes , startdate , updatedatetime , value ,  version , versionstartdate, key , ctl_action , ctl_validfrom , ctl_loading
+    from s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_deathdate;
+    get diagnostics l_stats:=row_count;
+    l_msg:=l_msg || 'all ' || l_stats::text || '; ';
+    l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, 'Insert in tmp_pxf_com_sbt_bm_ucp_retail_model_individual_deathdate from ext table: ' ||l_stats::text, 'INFO');
+
+    if l_stats >= l_ok_rowcount_threshold then
+        -- insert данных ЦОД из временной таблицы в stg-таблицу --
+        truncate table s_grnplm_vd_rozn_ss_stg.stg_retail_individual_deathdate;
+        insert into s_grnplm_vd_rozn_ss_stg.stg_retail_individual_deathdate(enddate, id, serviceattributes, startdate, updatedatetime, value,  version, versionstartdate, key, ctl_action, ctl_validfrom, ctl_loading)
+        select enddate, id, serviceattributes, startdate, updatedatetime, value,  version, versionstartdate, key, ctl_action, ctl_validfrom, ctl_loading
+        from tmp_pxf_com_sbt_bm_ucp_retail_model_individual_deathdate;
+        get diagnostics l_stats:=row_count;
+        l_msg:=l_msg || 'all ' || l_stats::text || '; ';
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, 'Insert in stg_retail_individual_deathdate from tmp table: ' ||l_stats::text, 'INFO');
+    else
+        l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+	            , '{p_location_txt='||p_location_txt||'}'
+	            'Not enough rows in source.'
+	        ,'FAIL');
+        l_log:=s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_deathdate;
+        return false;
+    end if;
+-- Конец --
+
+    drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_deathdate;
+
+    perform s_grnplm_vd_rozn_ss_core.srv_set_parameter_value('PREP_STG_RETAIL_INDIVIDUAL_DEATHDATE', 'LOAD_DT', cast(current_date as varchar(20)));
+            l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+            , 'PREP_STG_RETAIL_INDIVIDUAL_DEATHDATE; l_state: ' || current_date::varchar(10)
+            , 'INFO');
+	
+    l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+	        , '{p_location_txt='||p_location_txt||'}'
+	        , 'SUCCESS');
+	l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+	return true;
+
+exception when others then
+	l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_error(l_log, SQLSTATE, SQLERRM);
+	l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+	return false;
+
+end
+
+
+$function$;
+
+
+
+-- source: greenplum/scripts/stg/functions/_old_sp_prep_stg_retail_individual_frontmarker.sql
+-- object: s_grnplm_vd_rozn_ss_stg.sp_prep_stg_retail_individual_frontmarker (function)
+CREATE OR REPLACE FUNCTION s_grnplm_vd_rozn_ss_stg.sp_prep_stg_retail_individual_frontmarker(p_location_txt text)
+ RETURNS boolean
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 's_grnplm_vd_rozn_ss_core', 's_grnplm_vd_rozn_ss_stg'
+AS $function$
+declare
+	l_log s_grnplm_vd_rozn_ss_core.tp_log_instance;
+	l_stats bigint;
+	l_stats_common bigint;
+	l_item record;
+	l_msg text:='';
+begin
+
+    l_log:=s_grnplm_vd_rozn_ss_core.srv_create_log('sp_prep_stg_retail_individual_frontmarker');
+    l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, '{p_location_txt='||p_location_txt||'}', 'START');
+
+    drop table if exists tmp_com_sbt_bm_ucp_retail_model_individual_frontmarker;
+    create temporary table tmp_com_sbt_bm_ucp_retail_model_individual_frontmarker (
+        enddate text,
+        frontmarker text,
+        frontmarker_short_foreign_key text,
+        id bigint,
+        reliable boolean,
+        sourcesystem text,
+        sourcesystem_short_foreign_key text,
+        startdate text,
+        updatedatetime text,
+        version int,
+        versionstartdate text,
+        key text,
+        ctl_action text,
+        ctl_validfrom text,
+        ctl_loading text
+	)distributed by (id);
+
+---------------------------------------------------------------------------------------------------------
+-- Сбор данных во внешнюю таблицу --
+
+	execute
+	'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_frontmarker' ;
+
+	execute
+	'create external table s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_frontmarker (' ||
+    'enddate text, frontmarker text, frontmarker_short_foreign_key text, id bigint, reliable boolean, sourcesystem text, sourcesystem_short_foreign_key text, startdate text, ' ||
+	'updatedatetime text, version int, versionstartdate text, key text, ctl_action text, ctl_validfrom text, ctl_loading text'
+	'	) location (''pxf://' || p_location_txt || ''') on all'||
+	'	format ''CUSTOM'' (formatter=''pxfwritable_import'')'||
+	'	encoding ''UTF8''';
+
+	l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+	    ,'Successfully recreated external table ext_pxf_com_sbt_bm_ucp_retail_model_individual_frontmarker'
+	    , 'INFO');
+
+    insert into tmp_com_sbt_bm_ucp_retail_model_individual_frontmarker
+        (enddate, frontmarker, id, reliable, sourcesystem, startdate, updatedatetime, version,
+            versionstartdate, key, ctl_action, ctl_validfrom, ctl_loading)
+    select
+        enddate, frontmarker, id, reliable, sourcesystem, startdate, updatedatetime, version,
+            versionstartdate, key, ctl_action, ctl_validfrom, ctl_loading
+    from s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_frontmarker;
+    get diagnostics l_stats:=row_count;
+
+
+    l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+        , 'Insert in temp table: '||l_stats::text
+        , 'INFO');
+
+    execute 'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_frontmarker';
+
+    if l_stats > 0 then
+        -- insert данных ЦОД из временной таблицы в stg-таблицу --
+        truncate table s_grnplm_vd_rozn_ss_stg.stg_retail_individual_frontmarker;
+        insert into s_grnplm_vd_rozn_ss_stg.stg_retail_individual_frontmarker
+        (enddate , frontmarker , id , reliable , sourcesystem , startdate , updatedatetime , version ,
+         versionstartdate , key , ctl_action , ctl_validfrom , ctl_loading )
+        select
+        enddate , frontmarker , id , reliable , sourcesystem , startdate , updatedatetime , version ,
+        versionstartdate , key , ctl_action , ctl_validfrom , ctl_loading
+        from tmp_com_sbt_bm_ucp_retail_model_individual_frontmarker;
+
+        get diagnostics l_stats:=row_count;
+
+        l_msg:=l_msg || 'all ' || l_stats::text || '; ';
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+            , 'Insert in stg_pxf_retail_individual_frontmarker from ext table: ' || l_stats::text
+            , 'INFO');
+
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+        , '{p_location_txt='||p_location_txt||'}'
+        , 'SUCCESS');
+
+        perform s_grnplm_vd_rozn_ss_core.srv_set_parameter_value('PREP_STG_RETAIL_INDIVIDUAL_FRONTMARKER', 'LOAD_DT', cast(current_date as varchar(20)));
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+                , 'PREP_STG_RETAIL_INDIVIDUAL_FRONTMARKER; l_state: ' || current_date::varchar(10)
+                , 'INFO');
+
+        l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        return true;
+    else
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+            , '{p_location_txt='||p_location_txt||'}'
+            , 'FAIL');
+        l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        return false;
+    end if;
+
+exception when others then
+	l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_error(l_log, SQLSTATE, SQLERRM);
+	l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+	return false;
+
+end
+$function$;
+
+
+
+-- source: greenplum/scripts/stg/functions/_old_sp_prep_stg_retail_individual_individual.sql
+-- object: s_grnplm_vd_rozn_ss_stg.sp_prep_stg_retail_individual_individual (function)
+CREATE OR REPLACE FUNCTION s_grnplm_vd_rozn_ss_stg.sp_prep_stg_retail_individual_individual(p_location_txt text)
+ RETURNS boolean
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 's_grnplm_vd_rozn_ss_core', 's_grnplm_vd_rozn_ss_stg'
+AS $function$
+declare
+	l_log s_grnplm_vd_rozn_ss_core.tp_log_instance;
+	l_stats bigint;
+	l_stats_common bigint;
+	l_item record;
+	l_msg text:='';
+    l_ok_flag boolean;              -- флаг отсутствия проблем
+    l_ok_rowcount_threshold bigint; -- минимальное количество строк в выгрузке по ЦОДу
+begin
+
+    l_log:=s_grnplm_vd_rozn_ss_core.srv_create_log('sp_prep_stg_retail_individual_individual');
+    l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, '{p_location_txt='||p_location_txt||'}', 'START');
+
+    l_ok_flag := true;               -- флаг отсутствия проблем
+	l_ok_rowcount_threshold = 10;    -- минимальное количество строк в выгрузке по ЦОДу
+
+    drop table if exists tmp_com_sbt_bm_ucp_retail_model_individual_individual;
+    create temporary table tmp_com_sbt_bm_ucp_retail_model_individual_individual (
+        deathdate text,
+        enddate text,
+        id bigint,
+        preferences text,
+        startdate text,
+        updatedatetime text,
+        version int, key text,
+        ctl_action text,
+        ctl_validfrom text,
+        ctl_loading text
+	) distributed by (id);
+
+---------------------------------------------------------------------------------------------------------
+-- Сбор данных во внешнюю таблицу --
+
+	execute
+	'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_individual' ;
+
+	execute
+	'create external table s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_individual (' ||
+    'deathdate text, ' ||
+	'enddate text, ' ||
+	'id bigint, ' ||
+	'preferences text, ' ||
+	'startdate text,' ||
+	'updatedatetime text, ' ||
+	'version int, key text, ctl_action text, ctl_validfrom text, ctl_loading text'
+	'	) location (''pxf://' || p_location_txt || ''') on all'||
+	'	format ''CUSTOM'' (formatter=''pxfwritable_import'')'||
+	'	encoding ''UTF8''';
+
+	l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log,'Successfully recreated external table ext_pxf_com_sbt_bm_ucp_retail_model_individual_individual ', 'INFO');
+
+    insert into tmp_com_sbt_bm_ucp_retail_model_individual_individual (deathdate, enddate, id, preferences, startdate
+        , updatedatetime,  version, key, ctl_action, ctl_validfrom, ctl_loading)
+    select
+        deathdate, enddate, id, preferences, startdate
+         , updatedatetime,  version, key, ctl_action, ctl_validfrom
+         , ctl_loading
+    from s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_individual;
+    get diagnostics l_stats:=row_count;
+
+    l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+        , 'Insert in temp table: '||l_stats::text
+        , 'INFO');
+
+    execute 'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_individual';
+
+    if l_stats >= l_ok_rowcount_threshold then
+
+        -- insert данных ЦОД из временной таблицы в stg-таблицу --
+        truncate table s_grnplm_vd_rozn_ss_stg.stg_retail_individual_individual;
+        insert into s_grnplm_vd_rozn_ss_stg.stg_retail_individual_individual
+            (deathdate, enddate, id, preferences, startdate, updatedatetime,  version, key, ctl_action, ctl_validfrom, ctl_loading)
+        select
+            deathdate, enddate, id, preferences, startdate, updatedatetime,  version, key, ctl_action, ctl_validfrom, ctl_loading
+        from tmp_com_sbt_bm_ucp_retail_model_individual_individual;
+
+        get diagnostics l_stats:=row_count;
+
+        l_msg:=l_msg || 'all ' || l_stats::text || '; ';
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+            , 'Insert in stg_retail_individual_individual from ext table: ' || l_stats::text
+            , 'INFO');
+
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+        , '{p_location_txt='||p_location_txt||'}'
+        , 'SUCCESS');
+
+        perform s_grnplm_vd_rozn_ss_core.srv_set_parameter_value('PREP_STG_RETAIL_INDIVIDUAL_INDIVIDUAL', 'LOAD_DT', cast(current_date as varchar(20)));
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+                , 'PREP_STG_RETAIL_INDIVIDUAL_INDIVIDUAL; l_state: ' || current_date::varchar(10)
+                , 'INFO');
+
+        l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        return true;
+    else
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+            , '{p_location_txt='||p_location_txt||'}'
+            , 'FAIL');
+        l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        return false;
+    end if;
+
+exception when others then
+	l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_error(l_log, SQLSTATE, SQLERRM);
+	l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+	return false;
+
+end
+$function$;
+
+
+
+-- source: greenplum/scripts/stg/functions/_old_sp_prep_stg_retail_individual_preferences.sql
+-- object: s_grnplm_vd_rozn_ss_stg.sp_prep_stg_retail_individual_preferences (function)
+CREATE OR REPLACE FUNCTION s_grnplm_vd_rozn_ss_stg.sp_prep_stg_retail_individual_preferences(p_location_txt text)
+ RETURNS boolean
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 's_grnplm_vd_rozn_ss_core', 's_grnplm_vd_rozn_ss_stg'
+AS $function$
+    declare
+        l_log s_grnplm_vd_rozn_ss_core.tp_log_instance;
+        l_stats bigint;
+        l_stats_common bigint;
+        l_item record;
+        l_msg text:='';
+        l_ok_flag boolean;
+        l_ok_rowcount_threshold bigint;
+    begin
+
+        l_log:=s_grnplm_vd_rozn_ss_core.srv_create_log('sp_prep_stg_retail_individual_preferences');
+        l_log:=s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log, '{p_location_txt='||p_location_txt||'}', 'START');
+
+        l_ok_flag := true;               -- флаг отсутствия проблем
+        l_ok_rowcount_threshold = 10;    -- минимальное количество строк в выгрузке по ЦОДу
+
+        drop table if exists tmp_com_sbt_bm_ucp_retail_model_individual_preferences;
+        create temporary table tmp_com_sbt_bm_ucp_retail_model_individual_preferences(
+            customeravailabilitytime                   text,
+            customeravailabilitytime_short_foreign_key text,
+            customertimezone                           text,
+            customertimezone_short_foreign_key         text,
+            enddate                                    text,
+            frontmarkers                               text,
+            id                                         bigint,
+            startdate                                  text,
+            updatedatetime                             text,
+            version                                    int,
+            versionstartdate                           text,
+            key                                        text,
+            ctl_action                                 text,
+            ctl_validfrom                              text,
+            ctl_loading                                text
+        )distributed by (id);
+
+    ---------------------------------------------------------------------------------------------------------
+    -- Сбор данных во внешнюю таблицу --
+
+        execute	'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_preferences' ;
+
+        execute
+        'create external table s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_preferences (' ||
+        'customeravailabilitytime text, customeravailabilitytime_short_foreign_key text, customertimezone text, customertimezone_short_foreign_key text, enddate text, frontmarkers text, ' ||
+        'id bigint, startdate text, updatedatetime text, version int, versionstartdate text, key text, ctl_action text, ctl_validfrom text, ctl_loading text'
+        '	) location (''pxf://' || p_location_txt || ''') on all'||
+        '	format ''CUSTOM'' (formatter=''pxfwritable_import'')'||
+        '	encoding ''UTF8''';
+        get diagnostics l_stats:=row_count;
+
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+				, 'Successfully recreated external table ext_pxf_com_sbt_bm_ucp_retail_model_individual_preferences, insert: '||l_stats::text
+				, 'INFO');
+
+
+        insert into tmp_com_sbt_bm_ucp_retail_model_individual_preferences(
+            enddate, frontmarkers, id, startdate, updatedatetime,
+             version, versionstartdate, key, ctl_action, ctl_validfrom, ctl_loading)
+        select
+            enddate, frontmarkers, id, startdate, updatedatetime,
+            version, versionstartdate, key, ctl_action, ctl_validfrom, ctl_loading
+        from s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_preferences;
+        get diagnostics l_stats:=row_count;
+
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+            , 'Insert in temp table: '||l_stats::text
+            , 'INFO');
+
+        execute 'drop external table if exists s_grnplm_vd_rozn_ss_stg.ext_pxf_com_sbt_bm_ucp_retail_model_individual_preferences';
+
+        if l_stats >= l_ok_rowcount_threshold then
+            truncate table s_grnplm_vd_rozn_ss_stg.stg_retail_individual_preferences;
+            insert into s_grnplm_vd_rozn_ss_stg.stg_retail_individual_preferences
+                (enddate, frontmarkers, id, startdate, updatedatetime,
+                 version, versionstartdate, key, ctl_action, ctl_validfrom, ctl_loading)
+            select
+             enddate , frontmarkers , id , startdate , updatedatetime ,
+             version , versionstartdate , key , ctl_action , ctl_validfrom , ctl_loading
+            from tmp_com_sbt_bm_ucp_retail_model_individual_preferences;
+
+            get diagnostics l_stats:=row_count;
+
+            l_msg:=l_msg || 'all ' || l_stats::text || '; ';
+            l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+                , 'Insert in stg_retail_individual_preferences from ext table: ' ||l_stats::text
+                , 'INFO');
+
+            l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+                , '{p_location_txt='||p_location_txt||'}'
+                , 'SUCCESS');
+
+            perform s_grnplm_vd_rozn_ss_core.srv_set_parameter_value('PREP_STG_RETAIL_INDIVIDUAL_PREFERENCES', 'LOAD_DT', cast(current_date as varchar(20)));
+                l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+                        , 'PREP_STG_RETAIL_INDIVIDUAL_PREFERENCES; l_state: ' || current_date::varchar(10)
+                        , 'INFO');
+
+            l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+            return true;
+        else
+            l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+                , 'l_stats: ' ||l_stats::text || ' and l_ok_rowcount_threshold = ' || l_ok_rowcount_threshold::text
+                , 'INFO');
+
+            l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_entry(l_log
+                , '{p_location_txt='||p_location_txt||'}'
+                , 'FAIL');
+            l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+
+            return false;
+        end if;
+
+    exception when others then
+        l_log := s_grnplm_vd_rozn_ss_core.srv_add_log_error(l_log, SQLSTATE, SQLERRM);
+        l_log := s_grnplm_vd_rozn_ss_core.srv_save_log(l_log);
+        return false;
+
+    end
+
+    $function$;
+
+"
+LINE 2: $$
+        ^
